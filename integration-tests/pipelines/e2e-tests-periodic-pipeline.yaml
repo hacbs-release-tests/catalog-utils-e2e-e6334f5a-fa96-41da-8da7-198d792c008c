@@ -33,7 +33,7 @@ spec:
           - name: CONTAINER_IMAGE
         steps:
           - name: get-container-image
-            image: quay.io/konflux-ci/release-service-utils@sha256:e852a62497c4537059bb1f4c3ddf5c1a813b2b22bd9f4bb826cffb36af7d5f65
+            image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:b54217af837f5386805aca6ff12d8b199a7fa77278faf2363abef7f0fee1984d
             env:
               - name: SNAPSHOT
                 value: $(params.SNAPSHOT)
@@ -253,7 +253,7 @@ spec:
               optional: true
         steps:
           - name: send-result-to-slack
-            image: quay.io/konflux-ci/release-service-utils@sha256:5546fa78d3c88d7b6a2e8cff8902f7757f00541d0bbaf113b9f293133894afa3
+            image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:b54217af837f5386805aca6ff12d8b199a7fa77278faf2363abef7f0fee1984d
             volumeMounts:
               - name: slack-token
                 mountPath: "/tmp/secrets"
